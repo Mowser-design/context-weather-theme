@@ -1,0 +1,9 @@
+{
+  "name": "context-weather",
+  "version": "0.2.0",
+  "description": "A theme whose sky follows your context window, over a mountain range: sunny under 250,000 tokens, cloudy under 350,000, rainy above.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "Ben AI (original), Mowser (mountain version)"
+  }
+}
